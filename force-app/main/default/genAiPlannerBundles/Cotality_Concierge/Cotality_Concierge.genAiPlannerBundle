@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <description>Originally setup for the Cotality &quot;Delivery Automation RFP&quot; demo.  See slack channel #rfp-cotality-delivery-automation for more information.</description>
+    <genAiFunctions>
+        <genAiFunctionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</genAiFunctionName>
+    </genAiFunctions>
+    <genAiPlugins>
+        <genAiPluginName>New_Product_Onboarding_Support</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Product_Inquiry_Handling</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiCustomizedPlugin>
+            <canEscalate>true</canEscalate>
+            <description>Handles requests from users who want to transfer or escalate their conversation to a live human agent.</description>
+            <genAiPluginInstructions>
+                <description>If a user explicitly asks to transfer to a live agent, escalate the conversation.</description>
+                <developerName>instruction_0_1754972703242</developerName>
+                <language xsi:nil="true"/>
+                <masterLabel>instruction_0_1754972703242</masterLabel>
+                <sortOrder xsi:nil="true"/>
+            </genAiPluginInstructions>
+            <genAiPluginInstructions>
+                <description>write something</description>
+                <developerName>instruction_1_1754972703242</developerName>
+                <language xsi:nil="true"/>
+                <masterLabel>instruction_1_1754972703242</masterLabel>
+                <sortOrder xsi:nil="true"/>
+            </genAiPluginInstructions>
+            <language>en_US</language>
+            <masterLabel>Escalation</masterLabel>
+            <name>Escalation</name>
+            <pluginType>Topic</pluginType>
+            <scope>Your job is to transfer the conversation to a live agent if a user explicitly asks for human assistance or has a complex issue that requires human intervention.</scope>
+        </genAiCustomizedPlugin>
+        <genAiPluginName>SvcCopilotTmpl__Escalation</genAiPluginName>
+    </genAiPlugins>
+    <masterLabel>Cotality Concierge</masterLabel>
+    <plannerType>AiCopilot__ReAct</plannerType>
+    <ruleExpressions>
+        <conditions>
+            <leftOperand>isVerified</leftOperand>
+            <leftOperandType>Variable</leftOperandType>
+            <operator>equal</operator>
+            <rightOperandValue>true</rightOperandValue>
+        </conditions>
+        <expression>Verified_User</expression>
+        <expressionLabel>Verified User</expressionLabel>
+        <expressionName>Verified_User</expressionName>
+        <expressionType>sel</expressionType>
+    </ruleExpressions>
+</GenAiPlannerBundle>

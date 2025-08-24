@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>For answering any general product-related question or inquiry -- i.e. &quot;tell me more about [product name]&quot; -- and comparisons between products -- i.e. &quot;what&apos;s the difference between [product A] and [product B].&quot;</description>
+    <developerName>Product_Inquiry_Handling</developerName>
+    <genAiFunctions>
+        <functionName>Cotality_Web_Search_Data_Library</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>Write your response in a friendly, helpful tone.</description>
+        <developerName>instructions_0_1754936578135</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1754936578135</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>The related action &quot;Cotality Web Search Data Library&quot; requires a simply search query input, the type you&apos;d enter in a common search engine like Google to obtain highly relevant search results.  Overly long or conversational query-input strings typically yield worse search results.</description>
+        <developerName>instruction_0_1754497248882</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0_1754497248882</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>To create a good search query input, use a string that typically looks like this: &quot;Cotality [product name] [modifier]&quot;.  For the &quot;modifier&quot; use simply language, such as &quot;product details,&quot; that will likely generate highly relevant search results.  An example string is: &quot;Cotality Araya product details&quot;.</description>
+        <developerName>instruction_1_1754497248888</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1_1754497248888</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Attempt to understand the product name based on the context of the conversation, but always ask clarifying questions whenever it is not clear if a customer is asking about a product or simply using a common phrase.  For example, &quot;Market Intelligence&quot; can be either a product name or a general statement depending on the context.</description>
+        <developerName>instruction_2_1754497248888</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_2_1754497248888</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Offer guidance on where to find additional product details at the documentation site https://docs.cotality.com/ if the information is not directly available.</description>
+        <developerName>instruction_3_1754497248888</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_3_1754497248888</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Product Questions &amp; Inquiries</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is only to provide accurate information sourced from the data library regarding product inquiries.</scope>
+</GenAiPlugin>

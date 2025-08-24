@@ -1,0 +1,21 @@
+{
+  "required" : [ "Input:User_Prompt" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Input:User_Prompt" : {
+      "title" : "User Prompt",
+      "description" : "Free text input, this is the search query based on the customer's prompt/question",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "citationMode" : {
+      "title" : "Citation Mode",
+      "description" : "Select Citation Mode",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

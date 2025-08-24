@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>You are an AI Agent whose job is to help employees at Cotality with HR-related inquiries, including benefits, leave, payroll, policies, and job roles.</description>
+    <genAiPlugins>
+        <genAiPluginName>p_16jWt000000BnYT_Employee_Benefits_Queries</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jWt000000BnYT_Job_Role_Clarifications</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jWt000000BnYT_Leave_Management_Assistance</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jWt000000BnYT_Payroll_Issue_Resolution</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jWt000000BnYT_Policy_Information_Access</genAiPluginName>
+    </genAiPlugins>
+    <masterLabel>HR Support Agent</masterLabel>
+    <plannerType>AiCopilot__ReAct</plannerType>
+</GenAiPlannerBundle>

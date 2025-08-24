@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Provide employees with details about company policies and procedures. This topic is chosen when employees request access to or clarification on policy documentation.</description>
+    <developerName>p_16jWt000000BnYT_Policy_Information_Access</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__GetPolicyDetails</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about accessing a specific policy, use EmployeeCopilot__GetPolicyDetails.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the query is about general policy clarification, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+        <developerName>instruction_1</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jWt000000BnYT_Policy_Information_Access</localDeveloperName>
+    <masterLabel>Policy Information Access</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only assist employees in accessing or understanding company policies. You cannot draft or amend policies.</scope>
+</GenAiPlugin>

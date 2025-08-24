@@ -1,0 +1,84 @@
+{
+  "required" : [ "varDeliveryProjectId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "varDeliveryProjectId" : {
+      "title" : "varDeliveryProjectId",
+      "description" : "This is the recordId of the Case record that will look up the Work Order (relabeled \"Delivery Project\") that's being used to manage the onboarding project. The updates to Billing and Project Contacts need to be made on this Work Order record.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "varNewBillingContactEmail" : {
+      "title" : "varNewBillingContactEmail",
+      "description" : "If the Billing Contact needs to be updated, input the email of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewBillingContactFirstName" : {
+      "title" : "varNewBillingContactFirstName",
+      "description" : "If the Billing Contact needs to be updated, input the first name of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewBillingContactLastName" : {
+      "title" : "varNewBillingContactLastName",
+      "description" : "If the Billing Contact needs to be updated, input the last name of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewBillingContactPhone" : {
+      "title" : "varNewBillingContactPhone",
+      "description" : "If the Billing Contact needs to be updated, input the phone number of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewProjectContactEmail" : {
+      "title" : "varNewProjectContactEmail",
+      "description" : "If the Project Contact needs to be updated, input the email of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewProjectContactFirstName" : {
+      "title" : "varNewProjectContactFirstName",
+      "description" : "If the Project Contact needs to be updated, input the first name of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewProjectContactLastName" : {
+      "title" : "varNewProjectContactLastName",
+      "description" : "If the Project Contact needs to be updated, input the last name of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varNewProjectContactPhone" : {
+      "title" : "varNewProjectContactPhone",
+      "description" : "If the Project Contact needs to be updated, input the phone of the new contact in this variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "varUpdateBillingContact" : {
+      "title" : "varUpdateBillingContact",
+      "description" : "This is a boolean variable used to indicate whether the Billing Contact needs to be updated. A value of \"True\" indicates that the Billing Contact does need to be updated.",
+      "lightning:type" : "lightning__booleanType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "varUpdateProjectContact" : {
+      "title" : "varUpdateProjectContact",
+      "description" : "This is a boolean variable used to indicate whether the Project Contact needs to be updated. A value of \"True\" indicates that the Project Contact does need to be updated.",
+      "lightning:type" : "lightning__booleanType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

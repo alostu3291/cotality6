@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Using the provided user query, search websites for relevant answers using the &quot;web search&quot; Data Library.</description>
+    <developerName>Cotality_Web_Search_Data_Library</developerName>
+    <invocationTarget>Cotality_Web_Search_Data_Library</invocationTarget>
+    <invocationTargetType>generatePromptResponse</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <masterLabel>Cotality Web Search Data Library</masterLabel>
+    <progressIndicatorMessage>Searching the web</progressIndicatorMessage>
+</GenAiFunction>

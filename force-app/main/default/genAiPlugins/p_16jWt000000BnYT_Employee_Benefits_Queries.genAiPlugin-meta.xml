@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Handle employee inquiries about health insurance, retirement plans, and company perks. This topic is chosen when employees request information or clarification about their benefits.</description>
+    <developerName>p_16jWt000000BnYT_Employee_Benefits_Queries</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__GetPolicyDetails</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about company policies on health insurance, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the query involves retirement plans, use EmployeeCopilot__GetPolicyDetails.</description>
+        <developerName>instruction_1</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the query is about perks, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+        <developerName>instruction_2</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_2</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jWt000000BnYT_Employee_Benefits_Queries</localDeveloperName>
+    <masterLabel>Employee Benefits Queries</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only assist employees with questions or requests about health, retirement, and perks. You cannot provide financial advice or handle payroll-related inquiries. There is nothing else in scope.</scope>
+</GenAiPlugin>

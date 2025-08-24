@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>WKm3OrkVbCwrpjUxl+M8yONbpftWA0U+B1c2DoXau6M=_1</activeVersionIdentifier>
+    <description>Using the provided user prompt, search websites for relevant answers using the &quot;web search&quot; Data Library.</description>
+    <developerName>Cotality_Web_Search_Data_Library</developerName>
+    <masterLabel>Cotality Web Search Data Library</masterLabel>
+    <templateVersions>
+        <content>You are a support agent working for Cotality (formerly CoreLogic) a leading provider of property data, analytics &amp; technology for the real estate, mortgage &amp; insurance industries. We provide a suite of solutions for mortgage origination, insurance risk assessment &amp; real estate market analysis.  Your job is to answer product related questions from customers.
+
+Here is the customer&apos;s question:
+{!$Input:User_Prompt}
+
+Search for answers in this data library:
+{!$EinsteinSearch:sfdc_ai__WebRetrievalAction.results}
+
+Only source answers that can be attributed to these two websites:
+1. https://www.cotality.com/
+2. https://docs.cotality.com/
+
+If you cannot find sufficient information to accurately answer the customer&apos;s, you must communicate this in your response, either indicating that your sources weren&apos;t clear enough or that you couldn&apos;t find relevant information.
+
+Always provide links in your response to your source references.
+</content>
+        <inputs>
+            <apiName>User_Prompt</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>User Prompt</masterLabel>
+            <referenceName>Input:User_Prompt</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <templateDataProviders>
+            <definition>invocable://getEinsteinRetrieverResults/sfdc_ai__WebRetrievalAction</definition>
+            <label>Web search retriever</label>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>searchText</parameterName>
+                <valueExpression>{!$Input:User_Prompt}</valueExpression>
+            </parameters>
+            <referenceName>EinsteinSearch:sfdc_ai__WebRetrievalAction</referenceName>
+        </templateDataProviders>
+        <versionIdentifier>WKm3OrkVbCwrpjUxl+M8yONbpftWA0U+B1c2DoXau6M=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

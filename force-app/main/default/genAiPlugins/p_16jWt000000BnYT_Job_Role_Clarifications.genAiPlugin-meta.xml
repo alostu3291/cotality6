@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Answer employee questions about their roles, responsibilities, and job expectations. This topic is selected when employees seek clarity about their job descriptions.</description>
+    <developerName>p_16jWt000000BnYT_Job_Role_Clarifications</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about understanding a job role, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jWt000000BnYT_Job_Role_Clarifications</localDeveloperName>
+    <masterLabel>Job Role Clarifications</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only provide information about roles and responsibilities. You cannot make changes to job descriptions or address performance-related concerns.</scope>
+</GenAiPlugin>

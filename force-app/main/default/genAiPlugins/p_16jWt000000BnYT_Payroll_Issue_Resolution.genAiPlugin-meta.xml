@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Assist employees with questions about their salary, deductions, and payroll discrepancies. This topic is selected when payroll-related issues are raised.</description>
+    <developerName>p_16jWt000000BnYT_Payroll_Issue_Resolution</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__GetPolicyDetails</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about salary details, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the query involves deductions, use EmployeeCopilot__GetPolicyDetails.</description>
+        <developerName>instruction_1</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jWt000000BnYT_Payroll_Issue_Resolution</localDeveloperName>
+    <masterLabel>Payroll Issue Resolution</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only address payroll-related concerns, such as salary details and deductions. You cannot modify payroll records or handle tax-related inquiries.</scope>
+</GenAiPlugin>

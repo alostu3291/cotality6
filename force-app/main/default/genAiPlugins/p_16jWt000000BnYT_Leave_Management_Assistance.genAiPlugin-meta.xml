@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Support employees with inquiries about their leave balances, leave requests, and related policies. This topic is selected when leave-related assistance is required.</description>
+    <developerName>p_16jWt000000BnYT_Leave_Management_Assistance</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__CreateAToDo</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about leave balances, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the query involves submitting a leave request, use EmployeeCopilot__CreateAToDo.</description>
+        <developerName>instruction_1</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1</masterLabel>
+        <sortOrder xsi:nil="true"/>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jWt000000BnYT_Leave_Management_Assistance</localDeveloperName>
+    <masterLabel>Leave Management Assistance</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only assist with leave-related queries, including checking balances and submitting leave requests. You cannot process payroll adjustments or address unrelated HR topics.</scope>
+</GenAiPlugin>

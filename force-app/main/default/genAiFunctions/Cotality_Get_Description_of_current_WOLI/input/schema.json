@@ -1,0 +1,14 @@
+{
+  "required" : [ "varDeliveryProjectId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "varDeliveryProjectId" : {
+      "title" : "varDeliveryProjectId",
+      "description" : "The recordId of the customer's Delivery Project, will be used to look up related Delivery Project Milestone records.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}
